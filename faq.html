@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Responsive Marquee</title>
+  <link rel="stylesheet" href="style.css">
+
+<style>
+
+    body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.marquee {
+  width: 100%;
+  overflow: hidden;
+  background: #111;
+  color: #fff;
+}
+
+.marquee-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-width: 100%;
+  padding: 10px 20px;
+  gap: 20px;
+
+ animation: scroll 35s linear infinite;
+
+}
+
+.text {
+  white-space: nowrap;
+  font-size: 1rem;
+}
+
+.logo {
+  height: 40px;
+  width: auto;
+}
+
+/* Animation */
+@keyframes scroll {
+  0% {
+    transform: translateX(100%);
+  }
+  100% {
+    transform: translateX(-100%);
+  }
+}
+
+/* Mobile responsive */
+@media (max-width: 600px) {
+  .text {
+    font-size: 0.9rem;
+  }
+
+  .logo {
+    height: 30px;
+  }
+}
+
+</style>
+
+
+
+
+</head>
+<body>
+
+<div class="marquee">
+  <div class="marquee-content">
+    <span class="text left">🔥 Big Sale Today</span>
+
+    <img src="assets/img/logo/portfocus-logo-final.png" alt="Logo" class="logo">
+
+    <span class="text right">🚚 Free Shipping Worldwide</span>
+  </div>
+</div>
+
+</body>
+</html>
